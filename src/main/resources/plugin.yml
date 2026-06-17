@@ -1,0 +1,8 @@
+name: variableMinecartSpeed
+version: '1.0'
+
+main: fr.myriapod.variableMinecartSpeed.Main
+api-version: '1.21.1'
+authors: [ myriapod ]
+description: lil plugin to make player ridden minecarts faster. you may want to edit the config.
+
